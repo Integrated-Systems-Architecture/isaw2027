@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="64" viewBox="0 0 200 64">
+  <g transform="translate(6,0)">
+  <rect x="14.0" y="18.0" width="28" height="28" rx="4" fill="#ffffff"/>
+  <rect x="19.0" y="12.0" width="3" height="5" rx="1" fill="#ffffff"/>
+  <rect x="19.0" y="47.0" width="3" height="5" rx="1" fill="#ffffff"/>
+  <rect x="8.0" y="23.0" width="5" height="3" rx="1" fill="#ffffff"/>
+  <rect x="43.0" y="23.0" width="5" height="3" rx="1" fill="#ffffff"/>
+  <rect x="26.5" y="12.0" width="3" height="5" rx="1" fill="#ffffff"/>
+  <rect x="26.5" y="47.0" width="3" height="5" rx="1" fill="#ffffff"/>
+  <rect x="8.0" y="30.5" width="5" height="3" rx="1" fill="#ffffff"/>
+  <rect x="43.0" y="30.5" width="5" height="3" rx="1" fill="#ffffff"/>
+  <rect x="34.0" y="12.0" width="3" height="5" rx="1" fill="#ffffff"/>
+  <rect x="34.0" y="47.0" width="3" height="5" rx="1" fill="#ffffff"/>
+  <rect x="8.0" y="38.0" width="5" height="3" rx="1" fill="#ffffff"/>
+  <rect x="43.0" y="38.0" width="5" height="3" rx="1" fill="#ffffff"/>
+  <rect x="18.5" y="22.5" width="8" height="8" rx="1.5" fill="#e07a1f"/>
+  <rect x="29.5" y="22.5" width="8" height="8" rx="1.5" fill="#12355b"/>
+  <rect x="18.5" y="33.5" width="8" height="8" rx="1.5" fill="#12355b"/>
+  <rect x="29.5" y="33.5" width="8" height="8" rx="1.5" fill="#e07a1f"/>
+  <text x="57" y="35" font-family="Archivo Black" font-size="22" letter-spacing="0.2" fill="#ffffff">ISAW<tspan fill="#e07a1f">2027</tspan></text>
+  <text x="58" y="50" font-family="Fira Sans" font-weight="600" font-size="8.2" letter-spacing="1.15" fill="#c9d6e4">ISA STUDENT WORKSHOP</text>
+  </g>
+</svg>
