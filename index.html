@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ISAW 2027 – ISA Student Workshop</title>
 <link rel="icon" type="image/png" href="assets/favicon.png">
-<meta name="description" content="ISA Student Workshop 2027 (ISAW 2027): hardware accelerators designed by the students of the Integrated Systems Architecture course, Politecnico di Torino.">
+<meta name="description" content="ISA Student Workshop 2027: the end-of-lab mini-conference of the Integrated Systems Architecture course, Politecnico di Torino.">
 <style>
   :root {
     --ink: #1c2430;
@@ -27,70 +27,65 @@
     font-size: 17px;
   }
   a { color: var(--navy); }
-  header.hero {
-    background: var(--navy);
-    color: #fff;
-    padding: 56px 24px 44px;
-  }
+  header.hero { background: var(--navy); color: #fff; padding: 48px 24px 40px; }
   .wrap { max-width: 860px; margin: 0 auto; }
-  .logo { display: block; width: 250px; height: auto; margin: 0 0 22px -9px; }
-  .kicker {
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
-    font-size: 13px;
-    color: #c9d6e4;
-    margin: 0 0 10px;
-  }
-  h1 { font-size: 40px; line-height: 1.15; margin: 0 0 12px; }
-  .tagline { font-size: 19px; color: #e6edf5; margin: 0 0 22px; max-width: 640px; }
-  .when {
+  .logo { display: block; width: 250px; height: auto; margin: 0 0 20px -9px; }
+  .badge {
     display: inline-block;
-    border-left: 4px solid var(--accent);
-    padding: 4px 0 4px 14px;
-    font-size: 17px;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 999px;
+    padding: 3px 12px;
+    font-size: 14px;
+    color: #e6edf5;
+    margin: 0 0 16px;
+  }
+  h1 { font-size: 34px; line-height: 1.2; margin: 0 0 12px; }
+  .tagline { font-size: 19px; color: #e6edf5; margin: 0 0 22px; max-width: 660px; }
+  .when { display: inline-block; border-left: 4px solid var(--accent); padding: 4px 0 4px 14px; font-size: 17px; }
+  .cta {
+    display: inline-block;
+    margin: 22px 0 0;
+    background: var(--accent);
     color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 18px;
+    border-radius: 6px;
   }
-  nav {
-    border-bottom: 1px solid var(--line);
-    background: #fff;
-    position: sticky;
-    top: 0;
-  }
-  nav .wrap {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 4px 22px;
-    padding: 12px 24px;
-    font-size: 15px;
-  }
+  .cta:hover { background: #c96a14; }
+  nav { border-bottom: 1px solid var(--line); background: #fff; position: sticky; top: 0; }
+  nav .wrap { display: flex; flex-wrap: wrap; gap: 4px 22px; padding: 12px 24px; font-size: 15px; }
   nav a { text-decoration: none; color: var(--muted); }
   nav a:hover { color: var(--navy); }
   main { padding: 8px 24px 40px; }
   section { padding: 30px 0 8px; border-bottom: 1px solid var(--line); }
   section:last-of-type { border-bottom: none; }
   h2 { font-size: 24px; color: var(--navy); margin: 0 0 14px; }
-  h3 { font-size: 18px; margin: 20px 0 8px; }
   ul, ol { padding-left: 22px; }
   li { margin: 4px 0; }
+  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin: 6px 0 18px; }
+  .step { border: 1px solid var(--line); border-radius: 8px; padding: 14px; background: #fff; }
+  .step .n {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 28px; height: 28px; border-radius: 50%;
+    background: var(--navy); color: #fff; font-weight: 700; font-size: 14px; margin-bottom: 8px;
+  }
+  .step h3 { font-size: 17px; margin: 0 0 4px; }
+  .step p { margin: 0; color: var(--muted); font-size: 15px; }
   table.dates { width: 100%; border-collapse: collapse; margin: 4px 0 18px; }
   table.dates td { padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
   table.dates td:first-child { color: var(--muted); width: 55%; }
   table.dates td:last-child { font-weight: 600; }
-  .note {
-    background: var(--soft);
-    border-left: 4px solid var(--navy);
-    padding: 12px 16px;
-    margin: 14px 0 18px;
-  }
-  .committee { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 8px 0 18px; }
+  .note { background: var(--soft); border-left: 4px solid var(--navy); padding: 12px 16px; margin: 14px 0 18px; }
+  .people { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 8px 0 18px; }
   .person { border: 1px solid var(--line); border-radius: 6px; padding: 12px 14px; }
-  .person .role { font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
   .person .name { font-weight: 600; }
-  .person .org { color: var(--muted); font-size: 15px; }
+  .person a { font-size: 15px; }
   footer { background: var(--soft); border-top: 1px solid var(--line); padding: 26px 24px 34px; font-size: 15px; color: var(--muted); }
   footer p { margin: 0 0 10px; }
   @media (max-width: 600px) {
-    h1 { font-size: 30px; }
+    h1 { font-size: 27px; }
     body { font-size: 16px; }
     table.dates td:first-child { width: 50%; }
   }
@@ -101,125 +96,90 @@
 <header class="hero">
   <div class="wrap">
     <img class="logo" src="assets/isaw2027-logo-dark@2x.png" width="250" height="80" alt="ISAW 2027 – ISA Student Workshop logo">
-    <p class="kicker">Integrated Systems Architecture · Politecnico di Torino</p>
-    <h1>ISA Student Workshop 2027<br>(ISAW 2027)</h1>
-    <p class="tagline">Hardware accelerators for RISC-V systems, designed, implemented and reviewed by the students of the Integrated Systems Architecture course.</p>
-    <div class="when">March 1–2, 2027 · Politecnico di Torino, Turin, Italy</div>
+    <div class="badge">Internal event for the students of Integrated Systems Architecture, A.Y. 2026/27</div>
+    <h1>ISA Student Workshop 2027</h1>
+    <p class="tagline">The end-of-lab mini-conference of the ISA course. Your group writes up its accelerator as a short paper, you review the papers of your classmates, and everyone presents their work.</p>
+    <div class="when">March 1–2, 2027 · Politecnico di Torino</div><br>
+    <a class="cta" href="https://cmt3.research.microsoft.com/ISAW2027">Submit your paper on CMT</a>
   </div>
 </header>
 
 <nav>
   <div class="wrap">
-    <a href="#dates">Important dates</a>
-    <a href="#cfp">Call for papers</a>
-    <a href="#authors">Author guidelines</a>
-    <a href="#submission">Submission guidelines</a>
-    <a href="#review">Review process</a>
-    <a href="#committee">Committee</a>
-    <a href="#submit">Where and how to submit</a>
+    <a href="#how">How it works</a>
+    <a href="#dates">Dates</a>
+    <a href="#paper">Your paper</a>
+    <a href="#submit">Submitting</a>
+    <a href="#review">Reviewing</a>
+    <a href="#people">Organizers</a>
   </div>
 </nav>
 
 <main>
   <div class="wrap">
 
+    <section id="how">
+      <h2>How it works</h2>
+      <p>ISAW is a small, friendly rehearsal of how a real research conference works, run inside the course: the same tools, the same steps, just among us. It is the final step of the lab, after you have designed, implemented and integrated your accelerator in Labs 1 to 3.</p>
+      <div class="steps">
+        <div class="step"><div class="n">1</div><h3>Write</h3><p>Turn your Lab 1–3 work into a 6-page paper in the IEEE template.</p></div>
+        <div class="step"><div class="n">2</div><h3>Submit</h3><p>Upload it on CMT by January 31, one paper per group.</p></div>
+        <div class="step"><div class="n">3</div><h3>Review</h3><p>Read and review a few papers by other groups. The teaching staff add a meta-review.</p></div>
+        <div class="step"><div class="n">4</div><h3>Present</h3><p>Show your work to the class at the workshop, March 1–2.</p></div>
+      </div>
+    </section>
+
     <section id="dates">
-      <h2>Important dates</h2>
+      <h2>Dates</h2>
       <table class="dates">
         <tr><td>Paper submission deadline</td><td>January 31, 2027, 23:59 CET</td></tr>
-        <tr><td>Peer reviews due</td><td>TBD</td></tr>
-        <tr><td>Notification and reviews to authors</td><td>TBD</td></tr>
+        <tr><td>Reviews due</td><td>TBD</td></tr>
+        <tr><td>Reviews sent to the authors</td><td>TBD</td></tr>
         <tr><td>Workshop</td><td>March 1–2, 2027</td></tr>
       </table>
     </section>
 
-    <section id="cfp">
-      <h2>Call for papers</h2>
-      <p>ISAW 2027 is the closing event of the lab of the Integrated Systems Architecture (ISA) course of the M.Sc. in Electronic Engineering at Politecnico di Torino. Each group describes the hardware accelerator it designed across Labs 1 to 3 as a short conference paper. Papers go through double-blind peer review by fellow students and by the program committee, and are presented at the workshop.</p>
-      <h3>Topics</h3>
+    <section id="paper">
+      <h2>Your paper</h2>
+      <p>The paper describes one design that evolves across the labs, not three lab diaries. The template on the course portal (Materiale, labs) explains what goes in each section.</p>
       <ul>
-        <li>Architecture of domain-specific hardware accelerators: datapath, parallelism, buffering, control</li>
-        <li>RTL design and functional verification</li>
-        <li>Hardware/software co-design and integration in the X-HEEP RISC-V platform: bus interface, register map, drivers, data transfers</li>
-        <li>ASIC implementation: logic synthesis, place and route, timing closure</li>
-        <li>Evaluation of performance, area, power and energy against the software baseline</li>
-      </ul>
-      <h3>Who can submit</h3>
-      <p>Groups enrolled in the ISA course in the academic year 2026/27. Each group submits exactly one paper.</p>
-    </section>
-
-    <section id="authors">
-      <h2>Author guidelines</h2>
-      <ul>
-        <li><strong>Language:</strong> English.</li>
-        <li><strong>Fees:</strong> there is no registration fee.</li>
-        <li><strong>Authors:</strong> all members of the group are listed as authors of the submission in CMT. This is also how conflicts of interest are handled: no student reviews the paper of their own group.</li>
-        <li><strong>Originality:</strong> the paper describes the group's own work. Text, figures and data taken from other sources, including other groups, must be cited. Plagiarism leads to rejection.</li>
-        <li><strong>Presentation:</strong> at least one member of each group presents the paper at the workshop.</li>
-      </ul>
-    </section>
-
-    <section id="submission">
-      <h2>Submission guidelines</h2>
-      <ul>
-        <li><strong>Template:</strong> IEEEtran conference template, two columns, as provided on the course portal (Materiale, labs). Do not change margins, fonts or spacing.</li>
-        <li><strong>Length:</strong> at most 6 pages, references included. The limit is strict.</li>
-        <li><strong>Abstract and keywords:</strong> abstract of 120 to 180 words with the key results; 4 to 6 keywords.</li>
+        <li><strong>Format:</strong> IEEEtran conference template, two columns, in English. Do not change margins, fonts or spacing.</li>
+        <li><strong>Length:</strong> at most 6 pages, references included.</li>
+        <li><strong>Abstract:</strong> 120 to 180 words with your key numbers, plus 4 to 6 keywords.</li>
+        <li><strong>Anonymous:</strong> no names, group number, repository links or acknowledgments in the PDF, so that reviewing can be blind. Remove all the blue guide text of the template.</li>
+        <li><strong>Your own work:</strong> cite anything you take from others, including other groups.</li>
         <li><strong>File:</strong> a single PDF, at most 10 MB.</li>
-        <li><strong>Anonymity (double-blind):</strong> the PDF must not contain author names, the group number, repository links or acknowledgments. Remove all the blue guide text of the template before submitting.</li>
-        <li><strong>GitHub team:</strong> enter the name of your GitHub team in the dedicated field of the submission form. Only the chairs can see it.</li>
       </ul>
-    </section>
-
-    <section id="review">
-      <h2>Review process</h2>
-      <ul>
-        <li>Reviewing is double-blind: reviewers do not see the authors, and authors do not see the reviewers.</li>
-        <li>Each paper is reviewed by three students from other groups and receives a meta-review from a member of the program committee.</li>
-        <li>Every student reviews the papers assigned to them in CMT by the review deadline, using the review form published in CMT.</li>
-        <li>Reviews and meta-reviews are sent to the authors on the notification date.</li>
-      </ul>
-    </section>
-
-    <section id="committee">
-      <h2>Committee</h2>
-      <div class="committee">
-        <div class="person">
-          <div class="role">Workshop chair</div>
-          <div class="name">Luigi Giuffrida</div>
-          <div class="org">Politecnico di Torino</div>
-        </div>
-        <div class="person">
-          <div class="role">Program committee</div>
-          <div class="name">Alessandra Dolmeta</div>
-          <div class="org">Politecnico di Torino</div>
-        </div>
-        <div class="person">
-          <div class="role">Program committee</div>
-          <div class="name">Maurizio Martina</div>
-          <div class="org">Politecnico di Torino</div>
-        </div>
-      </div>
-      <p>Student reviewers: the members of the participating groups.</p>
     </section>
 
     <section id="submit">
-      <h2>Where and how to submit</h2>
-      <h3>Where</h3>
-      <p>Papers are submitted only through Microsoft CMT. The ISAW 2027 submission link will be published on this page shortly.</p>
-      <h3>How</h3>
+      <h2>Submitting</h2>
+      <p>We use Microsoft CMT, the same system many real conferences use. The ISAW 2027 site is <a href="https://cmt3.research.microsoft.com/ISAW2027">cmt3.research.microsoft.com/ISAW2027</a>.</p>
       <ol>
-        <li>Every member of the group creates a CMT account with their @studenti.polito.it address, following the <a href="https://cmt3.research.microsoft.com/docs/help/general/account-creation.html">CMT account creation guide</a>. The account is needed both to appear as an author and to review.</li>
-        <li>One member of the group creates the submission, uploads the PDF and adds the other members as co-authors, following the <a href="https://cmt3.research.microsoft.com/docs/help/author/author-submission-form.html">CMT guide for authors</a>.</li>
-        <li>Before the deadline, check that the PDF opens correctly and that all members are listed as authors. The submission can be edited until the deadline.</li>
+        <li>Every member of the group creates a CMT account with their @studenti.polito.it address (<a href="https://cmt3.research.microsoft.com/docs/help/general/account-creation.html">how to create an account</a>). You need it both to be an author and to review.</li>
+        <li>One member creates the submission, uploads the PDF and adds the other members as co-authors (<a href="https://cmt3.research.microsoft.com/docs/help/author/author-submission-form.html">how to submit</a>). Listing everyone also makes sure nobody gets their own group's paper to review.</li>
+        <li>In the dedicated field, paste the links to your Lab 1, Lab 2 and Lab 3 repositories. Only the organizers see them, not the reviewers.</li>
+        <li>You can change the submission until the deadline.</li>
       </ol>
-      <div class="note">
-        Questions about the workshop:
-        <ul>
-          <li>Luigi Giuffrida, <a href="mailto:luigi.giuffrida@polito.it">luigi.giuffrida@polito.it</a></li>
-          <li>Alessandra Dolmeta, <a href="mailto:alessandra.dolmeta@polito.it">alessandra.dolmeta@polito.it</a></li>
-          <li>Maurizio Martina, <a href="mailto:maurizio.martina@polito.it">maurizio.martina@polito.it</a></li>
-        </ul>
+    </section>
+
+    <section id="review">
+      <h2>Reviewing</h2>
+      <ul>
+        <li>After the deadline, each student gets a few papers by other groups to review in CMT.</li>
+        <li>Reviews are blind: you do not see who wrote the paper, and the authors do not see who reviewed it.</li>
+        <li>The review form asks for a short summary, a score on design, implementation, results and clarity, and the paper's strengths and weaknesses. Be specific and constructive: write the review you would like to receive.</li>
+        <li>For each paper, one of the organizers reads the reviews and writes a meta-review. Reviews and meta-reviews are then sent to the authors.</li>
+      </ul>
+    </section>
+
+    <section id="people">
+      <h2>Organizers</h2>
+      <p>Questions? Write to any of us.</p>
+      <div class="people">
+        <div class="person"><div class="name">Luigi Giuffrida</div><a href="mailto:luigi.giuffrida@polito.it">luigi.giuffrida@polito.it</a></div>
+        <div class="person"><div class="name">Alessandra Dolmeta</div><a href="mailto:alessandra.dolmeta@polito.it">alessandra.dolmeta@polito.it</a></div>
+        <div class="person"><div class="name">Maurizio Martina</div><a href="mailto:maurizio.martina@polito.it">maurizio.martina@polito.it</a></div>
       </div>
     </section>
 
@@ -228,7 +188,7 @@
 
 <footer>
   <div class="wrap">
-    <p>ISA Student Workshop 2027 · Integrated Systems Architecture course · Department of Electronics and Telecommunications (DET), Politecnico di Torino, Turin, Italy</p>
+    <p>ISA Student Workshop 2027 · Integrated Systems Architecture course · Department of Electronics and Telecommunications (DET), Politecnico di Torino</p>
     <p>The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support.</p>
   </div>
 </footer>
