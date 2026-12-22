@@ -77,6 +77,7 @@
   table.dates td { padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
   table.dates td:first-child { color: var(--muted); width: 55%; }
   table.dates td:last-child { font-weight: 600; }
+  .submit-link a { word-break: break-all; font-weight: 600; }
   .note { background: var(--soft); border-left: 4px solid var(--navy); padding: 12px 16px; margin: 14px 0 18px; }
   .people { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 8px 0 18px; }
   .person { border: 1px solid var(--line); border-radius: 6px; padding: 12px 14px; }
@@ -100,7 +101,7 @@
     <h1>ISA Student Workshop 2027</h1>
     <p class="tagline">The end-of-lab mini-conference of the ISA course. Your group writes up its accelerator as a short paper, you review the papers of your classmates, and everyone presents their work.</p>
     <div class="when">Politecnico di Torino · Workshop date: TBD</div><br>
-    <a class="cta" href="https://cmt3.research.microsoft.com/ISAW2027">Submit your paper on CMT</a>
+    <a class="cta" href="https://cmt3.research.microsoft.com/ISAW2027/Track/1/Submission/Create">Submit your paper on CMT</a>
   </div>
 </header>
 
@@ -154,10 +155,11 @@
 
     <section id="submit">
       <h2>Submitting</h2>
-      <p>We use Microsoft CMT, the same system many real conferences use. The ISAW 2027 site is <a href="https://cmt3.research.microsoft.com/ISAW2027">cmt3.research.microsoft.com/ISAW2027</a>.</p>
+      <p>We use Microsoft CMT, the same system many real conferences use.</p>
+      <div class="note submit-link"><strong>Submission link:</strong><br><a href="https://cmt3.research.microsoft.com/ISAW2027/Track/1/Submission/Create">https://cmt3.research.microsoft.com/ISAW2027/Track/1/Submission/Create</a></div>
       <ol>
-        <li>Every member of the group creates a CMT account with their @studenti.polito.it address (<a href="https://cmt3.research.microsoft.com/docs/help/general/account-creation.html">how to create an account</a>). You need it both to be an author and to review.</li>
-        <li>One member creates the submission, uploads the PDF and adds the other members as co-authors (<a href="https://cmt3.research.microsoft.com/docs/help/author/author-submission-form.html">how to submit</a>). Listing everyone also makes sure nobody gets their own group's paper to review.</li>
+        <li>Every member of the group <a href="https://cmt3.research.microsoft.com/User/Register?ReturnUrl=%2FISAW2027">creates a CMT account</a> with their @studenti.polito.it address (<a href="https://cmt3.research.microsoft.com/docs/help/general/account-creation.html">guide</a>). You need it both to be an author and to review.</li>
+        <li>One member opens the submission link above, uploads the PDF and adds the other members as co-authors (<a href="https://cmt3.research.microsoft.com/docs/help/author/author-submission-form.html">guide</a>). Listing everyone also makes sure nobody gets their own group's paper to review.</li>
         <li>In the dedicated field, paste the links to your Lab 1, Lab 2 and Lab 3 repositories. Only the organizers see them, not the reviewers.</li>
         <li>You can change the submission until the deadline.</li>
       </ol>
